@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência Um | Marketing Digital, Branding e Design que Geram Resultados</title>
+    <meta name="description"
+        content="A Agência Um impulsiona seu negócio com estratégias de Marketing Digital, Branding, Design UI/UX e desenvolvimento de Sites de alta performance.">
+    <meta name="theme-color" content="#ffffff">
+
+    <link rel="canonical" href="https://agenciaum.com.br">
+    <meta property="og:title" content="Agência Um | Marketing Digital e Design">
+    <meta property="og:description"
+        content="Impulsionamos negócios com estratégias de Marketing, Branding, UI/UX e Sites de alta performance.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://agenciaum.com.br">
+    <meta property="og:image" content="https://agenciaum.com.br/img/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Agência Um | Marketing Digital e Design">
+    <meta name="twitter:description"
+        content="Impulsionamos negócios com estratégias de Marketing, Branding, UI/UX e Sites de alta performance.">
+    <meta name="twitter:image" content="https://agenciaum.com.br/img/og-image.png">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicons/favicon-16x16.png">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="mask-icon" href="/img/favicons/safari-pinned-tab.svg" color="#5bbad5">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script defer src="js/main.js"></script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Agência Um",
+      "url": "https://agenciaum.com.br",
+      "logo": "https://agenciaum.com.br/img/logo.png",
+      "sameAs": [
+        "https://www.instagram.com/agenciaum",
+        "https://www.linkedin.com/company/agenciaum"
+      ]
+    }
+    </script>
+</head>
+
+<body class="bg-white dark:bg-gray-900 text-gray-800 dark:text-gray-200 font-sans antialiased">
+    <main id="main-content">
+        <section class="py-16 bg-gray-50 dark:bg-gray-800">
+            <div class="container mx-auto px-4 lg:px-6">
+                <nav aria-label="Breadcrumb" class="mb-4">
+                    <ol class="flex items-center space-x-2 text-sm">
+                        <li><a href="/" class="breadcrumb-link">Home</a></li>
+                        <li><span class="text-gray-400">/</span></li>
+                        <li><span class="font-medium text-gray-500 dark:text-gray-300">Contato</span></li>
+                    </ol>
+                </nav>
+                <h1 class="text-4xl md:text-5xl font-bold">Vamos tirar sua ideia do papel.</h1>
+                <p class="text-lg mt-2 text-gray-600 dark:text-gray-400">Preencha o formulário abaixo e nossa equipe
+                    entrará em contato em até 24 horas úteis para agendar uma conversa.</p>
+            </div>
+        </section>
+
+        <section class="py-16 md:py-24">
+            <div class="container mx-auto px-4 lg:px-6">
+                <div class="max-w-3xl mx-auto">
+                    <form id="contact-form" novalidate>
+                        <div class="hidden">
+                            <label for="website">Website</label>
+                            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="nome" class="form-label">Nome Completo</label>
+                                <input type="text" id="nome" name="nome" class="form-input" required minlength="2">
+                                <p class="form-error-msg" aria-live="polite"></p>
+                            </div>
+                            <div>
+                                <label for="email" class="form-label">Seu melhor e-mail</label>
+                                <input type="email" id="email" name="email" class="form-input" required>
+                                <p class="form-error-msg" aria-live="polite"></p>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+                            <div>
+                                <label for="telefone" class="form-label">Telefone (com DDD)</label>
+                                <input type="tel" id="telefone" name="telefone" class="form-input"
+                                    placeholder="(XX) XXXXX-XXXX" required>
+                                <p class="form-error-msg" aria-live="polite"></p>
+                            </div>
+                            <div>
+                                <label for="servico" class="form-label">Serviço de Interesse</label>
+                                <select id="servico" name="servico" class="form-input" required>
+                                    <option value="" disabled selected>Selecione um serviço</option>
+                                    <option value="Marketing Digital">Marketing Digital</option>
+                                    <option value="Branding">Branding e Identidade Visual</option>
+                                    <option value="UI/UX">Design UI/UX</option>
+                                    <option value="Website">Criação de Site/Landing Page</option>
+                                    <option value="Outro">Outro</option>
+                                </select>
+                                <p class="form-error-msg" aria-live="polite"></p>
+                            </div>
+                        </div>
+
+                        <div class="mt-6">
+                            <label for="mensagem" class="form-label">Conte-nos sobre seu projeto</label>
+                            <textarea id="mensagem" name="mensagem" rows="5" class="form-input" required
+                                minlength="10"></textarea>
+                            <p class="form-error-msg" aria-live="polite"></p>
+                        </div>
+
+                        <div class="mt-8 text-center">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                Enviar e Pedir Orçamento
+                                <span id="form-spinner"
+                                    class="hidden ml-2 border-2 border-white border-t-transparent rounded-full w-5 h-5 animate-spin"></span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

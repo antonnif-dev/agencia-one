@@ -1,0 +1,6 @@
+# Permite que todos os robôs de busca acessem todo o site.
+User-agent: *
+Disallow:
+
+# Localização do Sitemap para os robôs de busca.
+Sitemap: https://agenciaum.com.br/sitemap.xml

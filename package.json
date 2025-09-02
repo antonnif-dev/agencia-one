@@ -1,0 +1,16 @@
+{
+  "name": "agencia-one",
+  "version": "1.0.0",
+  "description": "Este repositório contém o código-fonte completo do site institucional da Agência Um, desenvolvido com HTML semântico, TailwindCSS e JavaScript puro.",
+  "main": "index.js",
+  "scripts": {
+    "tailwind:init": "tailwindcss init",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^4.1.12"
+  }
+}
